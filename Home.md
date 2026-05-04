@@ -11,4 +11,5 @@
 [![Searches](https://img.shields.io/badge/search-algorithms-critical)](searches/simple.cpp)
 [![Tasks](https://img.shields.io/badge/tasks-and_solves-green)](tasks/brackets.cpp)
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Tests](https://img.shields.io/badge/algorithm-tests-brightgreen)](tests/)
 </div>
